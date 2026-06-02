@@ -1052,3 +1052,8 @@ This assessment is designed to be implementable by a single engineer in 2–3 sp
 
 *Assessment prepared as part of QA Engineer technical evaluation.*
 *All findings are evidence-based from the provided files. No external data was fabricated.*
+
+
+
+Link GitHub : https://github.com/ahmadaqil06/QA-Assesment-VoiceScript.git
+
